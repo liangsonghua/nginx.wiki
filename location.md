@@ -69,3 +69,5 @@ location = patt {
 即 ‘/’能从左前缀匹配 ‘/foo’, ‘/foo’也能左前缀匹配’/foo’,
 此时, 真正访问 /var/www/html/index.html 
 原因:’/foo’匹配的更长,因此使用之.;
+**location的解析过程**
+![](http://i.imgur.com/eS6BDvb.png)
